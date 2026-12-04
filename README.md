@@ -1,3 +1,2 @@
-# Premium UI/UX Studio
-
-Reusable ChatGPT-first design and visual QA framework. Development version v0.4. External skills integration is partial; no approved visual baseline. Private pilot assets must not be committed.
+# Premium UI/UX Studio — v0.4 development
+ChatGPT-first reusable design and visual QA framework. Start with [Hebrew guide](guides/CHATGPT_GUIDE_HE.md). External skills are optional guidance, not installed plugins. No approved baseline or independent benchmark. Never commit private references, pilot screenshots or customer data.

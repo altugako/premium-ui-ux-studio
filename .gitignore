@@ -1,0 +1,9 @@
+qa-output/
+private-pilot/
+references/
+*.png
+*.webp
+*.jpg
+*.zip
+__pycache__/
+.env

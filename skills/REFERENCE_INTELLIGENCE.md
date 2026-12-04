@@ -1,0 +1,2 @@
+# Reference Intelligence
+Inventory source, dimensions, viewport, intended platform and visible regions. Identify layout, type, colors, spacing, images, icons, states. Label each observation measured, inferred or unknown. Do not infer hidden interactions from a static image. Produce region-level specification, preserve/improve/avoid matrix, and acceptance criteria. For each proposed improvement explain benefit and tradeoff. Use three concepts with identical content and viewport. Do not treat generated mockup as exact geometry until translated into measurable design.

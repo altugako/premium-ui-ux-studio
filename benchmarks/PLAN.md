@@ -1,0 +1,2 @@
+# Benchmark plan — independent experiment not yet executed
+Use one representative screen, same reference, content, assets, model, viewport and time/token budget. Compare A: plain prompt; B: phase-specific external guidance; C: framework with visual verification. Repeat if feasible; record model, commit, prompts, elapsed time, screenshots, defects, repair rounds and blocked checks. Blind review of visual quality and reference fidelity; distinguish aesthetic scores from pixel metrics. No claim of superiority until results exist.
