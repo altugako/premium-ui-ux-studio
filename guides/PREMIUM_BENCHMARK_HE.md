@@ -1,0 +1,4 @@
+# תוספת למדריך v0.5
+קראי גם את CHATGPT_GUIDE_HE.md. לפני פיתוח, הפעילי את ASSET_QUALITY_GATE ואת EXTERNAL_ADAPTERS. צרפי תמונות מקור איכותיות ולא חיתוכים מסקיצה. בקשי רשימת מקורות, רזולוציה וזכויות שימוש. אם אין נכסים איכותיים, סמני את ניסוי האיכות כחסום והמשיכי רק בבדיקות טכניות.
+לניסוי עצמאי פתחי שלוש שיחות חדשות עם אותו מודל ותוכן, אותו רפרנס ונכסים ואותו תקציב. A פרומפט רגיל, B הנחיות חיצוניות, C המתודולוגיה. אל תעבירי קוד בין הקבוצות. בקשי צילומי דפדפן אמיתיים ונתוני זמן ותיקונים. העבירי צילומים ללא שמות לבודק נפרד, לפי RUBRIC. אין לאשר baseline לפני אישור מפורש.
+פרומפט המשך: Activate Premium UI/UX Studio v0.5. Read the core, modules and status. Verify asset quality, actual tool access and approval gates. Use external guidance only as reviewed. Report evidence and blockers; do not claim independent benchmark or installed skills unless verified.

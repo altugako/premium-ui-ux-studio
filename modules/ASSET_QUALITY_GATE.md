@@ -1,0 +1,2 @@
+# Asset quality gate
+Before design comparison, require source/provenance, rights, actual dimensions, intended crop and display size at target DPR. Reject visibly blurry reference crops as final assets. Check decoded dimensions in browser and inspect at actual size. Never represent stock or generated images as real customer work. Freeze the same asset bytes across variants. If high-quality assets cannot be retrieved into the execution environment, mark premium benchmark BLOCKED; technical tests may continue separately. Do not publish private assets or derived screenshots.
